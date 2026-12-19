@@ -1,0 +1,18 @@
+# Machine-specific local environment snapshot (keep out of version control)
+docs/local-environment.md
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# OS noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor & IDE artifacts
+.idea/
+*.swp
+*.swo
+*~
